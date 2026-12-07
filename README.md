@@ -20,6 +20,7 @@ SUPPORT-TEAMS.template.md             # copy to SUPPORT-TEAMS.md — the teams t
 claude/                               # rename to .claude/ when you drop this in a repo
   skills/
     gate-review/SKILL.md              # reusable gate engine (model-invoked)
+    grill-me/SKILL.md                 # one-question-at-a-time interview against the open must-meets (/grill-me)
     setup-teams/SKILL.md              # interview to build both committees (/setup-teams)
     gate-concept/SKILL.md             # G0  (/gate-concept)
     gate-definition/SKILL.md          # G1  (/gate-definition)
@@ -84,9 +85,8 @@ gap; `SUPPORT-TEAMS.md` is optional.
 
 - Gate skills for G2a, G2b, G3 — copy `gate-definition` and swap the criteria block. The checklists
   already hold the criteria, so these stay thin.
-- The phase-work skills you pull in for your domain (a grilling skill to interrogate the concept, a
-  spec/prototype tool for the slice, review and bug-diagnosis tools for the build). What fills each
-  phase is domain-specific — see `CUSTOMIZE.md`.
+- The phase-work skills you pull in for your domain (a spec/prototype tool for the slice, review and
+  bug-diagnosis tools for the build). What fills each phase is domain-specific — see `CUSTOMIZE.md`.
 
 ## Team expansion later
 
