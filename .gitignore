@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Xcode / Swift (active once you create the app at pre-production)
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+.swiftpm/
+Package.resolved
+
+# Scratch — throwaway prototypes never get committed
+scratch/*
+!scratch/.gitkeep
+
+# Secrets
+*.env
+secrets/
