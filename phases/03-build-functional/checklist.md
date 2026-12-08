@@ -12,10 +12,11 @@ be rough. Nothing is faked.
 - [ ] No stubbed or faked parts remain  *(must-meet)*
 - [ ] Quality checks pass at the pre-agreed checkpoints  *(must-meet)*
 - [ ] Known-issues list exists and is triaged  *(must-meet)*
+- [ ] Instrumentation built and verified against the measurement plan: the data it calls for is actually collected and queryable  *(must-meet)*
 - [ ] Glossary and structural-decision records kept current as the design moved
 - [ ] Structural health check run at least once (the check against accumulating mess)
 
-Progress: 0 / 6  (must-meet: 0 / 4)
+Progress: 0 / 7  (must-meet: 0 / 5)
 
 ## Not in this phase — do not start
 
@@ -24,6 +25,6 @@ Progress: 0 / 6  (must-meet: 0 / 4)
 
 ## Gate G2a
 
-Eligible once all four must-meets are checked. Score should-meet: structural health (the mess
+Eligible once all five must-meets are checked. Score should-meet: structural health (the mess
 check), quality-check coverage, a performance/robustness sniff, honesty of the estimate to
 Complete. Floor 12 of 20. Recycle for a named gap; Go moves you to content and finish.

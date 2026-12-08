@@ -19,6 +19,12 @@ mechanisms — at target quality on one thin cut.
 - The approach the slice revealed is one you're willing to build the whole thing on. No known
   wall you're already planning to route around.
 - You can state the single riskiest remaining assumption and the slice tested it.
+- A measurement plan exists and Business Analytics has signed it off. Confirm it is real, not just
+  checked: every metric has a baseline, a target, a named owner, and a data source that can be
+  queried today; the product signals (Product Analytics review) tie to the core value and the
+  business outcome ties to the money or mission case. Existing measures and dashboards satisfy
+  this if they already cover the plan. "We'll figure out measurement later" is a FAIL: nothing
+  can be proven after launch without a baseline set before build.
 
 ## Should-meet (score 1–5 each; floor = 15 of 25)
 

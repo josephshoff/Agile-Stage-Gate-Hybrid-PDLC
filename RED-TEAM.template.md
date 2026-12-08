@@ -41,6 +41,7 @@ concept brief, proposes a roster with draft vetoes, and writes `RED-TEAM.md` fro
 > Owns: core value · engagement / retention
 > Attack whether it's repeatable, not just usable. Is the core loop worth reopening, or a one-time
 > novelty that dies after the first session?
+> - Measurement plan, product side: do the signals show repeat use of the core value, or just activity?
 >
 > `## Marketing & PR`  *(lens: Market)*
 > Owns: positioning · brand-safety veto
@@ -56,10 +57,13 @@ concept brief, proposes a roster with draft vetoes, and writes `RED-TEAM.md` fro
 > Owns: buildable / operable feasibility · scope honesty
 > Attack whether it can be built and operated solo: retention levers actually deliverable, moderation
 > operable by one person, scope honest for nights-and-weekends.
+> - Measurement plan, instrumentation: can the data it calls for actually be collected at launch?
 >
 > `## Finance`  *(lens: Finance)*
 > Owns: money model · scope-vs-reward
 > Attack whether the revenue math closes at a scale a solo launch can actually reach.
+> - Measurement plan, business side: is there a baseline, a target, and an owner for the outcome
+>   metric, and is the sign-off real?
 
 ## Example B — a physical service (firearms-training operation)
 

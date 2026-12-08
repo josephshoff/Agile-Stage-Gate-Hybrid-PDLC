@@ -8,7 +8,7 @@ becomes the input to the next Concept phase.
 ## Deliverables — produce these
 
 - [ ] Released / launched and live through your channel
-- [ ] Launch monitoring in place (failure reporting, key metrics, feedback)
+- [ ] Launch monitoring in place (failure reporting, key metrics, feedback), reporting against the measurement plan's baselines and targets
 - [ ] Day-one issues triaged against the rollback plan
 - [ ] Post-launch review written: what shipped, what held, what didn't
 

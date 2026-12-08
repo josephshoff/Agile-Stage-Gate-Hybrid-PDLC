@@ -13,10 +13,11 @@ then a thin slice that cuts through every hard part the full build will need.
 - [ ] The core proven good in real use, not just described  *(must-meet)*
 - [ ] Key structural decisions recorded (an ADR or equivalent): the approach you're willing to build the rest on, no known wall  *(must-meet)*
 - [ ] Riskiest assumption named and actually tested by the slice  *(must-meet)*
+- [ ] Measurement plan written and signed off by Business Analytics (and reviewed by Product Analytics): the product signals that prove the core value, the business outcome, a baseline and target for each metric, a named owner, and a data source that can actually be queried. Existing measures and dashboards count if they already cover it  *(must-meet)*
 - [ ] Glossary started: the shared vocabulary you and the agent will use
 - [ ] Rough build estimate: what doing it all costs, in time
 
-Progress: 0 / 7  (must-meet: 0 / 5)
+Progress: 0 / 8  (must-meet: 0 / 6)
 
 ## Not in this phase — do not start
 
@@ -25,7 +26,7 @@ Progress: 0 / 7  (must-meet: 0 / 5)
 
 ## Gate G1
 
-Eligible once all five must-meets are checked. `/gate-definition` scores the should-meet items
+Eligible once all six must-meets are checked. `/gate-definition` scores the should-meet items
 (quality bar, confidence the hard parts hold at full scale, change cost, estimate honesty, whether
 the core still holds up after more than one use; floor 15 of 25) and writes the record. Recycle
 sends the slice back into the loop with a named change list. Kill is honorable and cheap here. It
